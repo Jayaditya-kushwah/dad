@@ -1,0 +1,14 @@
+[
+  {
+    "id": "track-001",
+    "title": "Quiet Hours",
+    "src": "/audio/quiet-hours.mp3",
+    "loop": true
+  },
+  {
+    "id": "track-002",
+    "title": "Parchment & Ink",
+    "src": "/audio/parchment-and-ink.mp3",
+    "loop": true
+  }
+]

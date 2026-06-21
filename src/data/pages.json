@@ -1,0 +1,148 @@
+[
+  {
+    "id": "page-001",
+    "type": "photo",
+    "title": "Dad",
+    "date": "",
+    "imageSrc": "/images/dad.png",
+    "imageAlt": "A photo of my wonderful dad",
+    "caption": "my wonderful dad",
+    "backgroundColorHex": "#0D1B2A",
+    "textColorHex": "#F7F0E3",
+    "audioTrackId": "track-001"
+  },
+  {
+    "id": "page-002",
+    "type": "photo",
+    "title": "The Day We Met",
+    "date": "March 14, 2018",
+    "imageSrc": "/images/photo-meet.jpg",
+    "imageAlt": "A crowded coffee shop in the afternoon light",
+    "caption": "A Tuesday afternoon in the back of Café Lumière — neither of us had planned to stay so long.",
+    "backgroundColorHex": "#1A1208",
+    "textColorHex": "#F7F0E3"
+  },
+  {
+    "id": "page-003",
+    "type": "letter",
+    "title": "A Note from the Past",
+    "date": "December 25, 2019",
+    "letterBody": "**Dear future self,**\n\nI'm writing this on Christmas morning, snow falling outside the kitchen window and the world feeling impossibly still.\n\nThis year taught me that *love is a verb* — it is something you choose every morning, sometimes before coffee, often in the smallest acts. A hand on the shoulder. A light left on. A text that says nothing important at all.\n\nI don't know what you are carrying when you read this. But I hope you have not forgotten what this season felt like — the warmth of being seen, truly seen, by another person.\n\n*Hold onto that.* It is rarer than you think.",
+    "letterSignature": "With hope, your younger self",
+    "backgroundColorHex": "#F5E6C8",
+    "textColorHex": "#2C1810",
+    "audioTrackId": "track-002"
+  },
+  {
+    "id": "page-004",
+    "type": "photo",
+    "title": "Lisbon, Summer",
+    "date": "July 8, 2020",
+    "imageSrc": "/images/photo-lisbon.jpg",
+    "imageAlt": "Narrow cobblestone street lined with blue azulejo tiles",
+    "caption": "We got completely lost for four hours and it was the best four hours of the entire trip.",
+    "backgroundColorHex": "#1A1408",
+    "textColorHex": "#F7F0E3"
+  },
+  {
+    "id": "page-005",
+    "type": "timeline",
+    "title": "The Years",
+    "subtitle": "How we grew",
+    "events": [
+      {
+        "year": "2018",
+        "label": "First meeting",
+        "description": "Café Lumière. An accidental three-hour conversation over one cold coffee."
+      },
+      {
+        "year": "2019",
+        "label": "Moving in together",
+        "description": "A tiny apartment with one window. We made it beautiful."
+      },
+      {
+        "year": "2020",
+        "label": "The quiet year",
+        "description": "The world stopped. We stayed home and learned each other's silences."
+      },
+      {
+        "year": "2021",
+        "label": "Lisbon & beyond",
+        "description": "First international trip together. We ate pastéis de nata every single morning."
+      },
+      {
+        "year": "2022",
+        "label": "The proposal",
+        "description": "Rooftop. Unexpected rain. Said yes anyway."
+      },
+      {
+        "year": "2023",
+        "label": "The wedding",
+        "description": "Sixty people, one old barn, wildflowers everywhere."
+      },
+      {
+        "year": "2024",
+        "label": "Still here",
+        "description": "Still choosing each other. Every morning."
+      }
+    ],
+    "backgroundColorHex": "#0F0D0A",
+    "textColorHex": "#F7F0E3"
+  },
+  {
+    "id": "page-006",
+    "type": "video",
+    "title": "The Proposal",
+    "date": "September 3, 2022",
+    "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "videoPoster": "/images/video-poster-proposal.jpg",
+    "caption": "It rained. The ring box got wet. Nobody cared.",
+    "backgroundColorHex": "#100A08",
+    "textColorHex": "#F7F0E3"
+  },
+  {
+    "id": "page-007",
+    "type": "milestone",
+    "title": "We Said Yes",
+    "subtitle": "Engaged",
+    "date": "September 3, 2022",
+    "icon": "Heart",
+    "description": "On a rooftop in the rain, under a sky that broke open right on cue, everything we had been building toward finally had a name.",
+    "backgroundColorHex": "#0F0A08",
+    "textColorHex": "#F7F0E3",
+    "audioTrackId": "track-001"
+  },
+  {
+    "id": "page-008",
+    "type": "photo",
+    "title": "The Wedding Day",
+    "date": "June 17, 2023",
+    "imageSrc": "/images/photo-wedding.jpg",
+    "imageAlt": "Couple standing in doorway of old barn surrounded by wildflowers",
+    "caption": "The barn smelled like cedar and old wood. The wildflowers were Maya's idea. As always, she was right.",
+    "backgroundColorHex": "#1A1208",
+    "textColorHex": "#F7F0E3"
+  },
+  {
+    "id": "page-009",
+    "type": "milestone",
+    "title": "One Year",
+    "subtitle": "First Anniversary",
+    "date": "June 17, 2024",
+    "icon": "Star",
+    "description": "A year of learning that love is not a feeling that sustains itself — it is a discipline, a craft, a garden you tend together even when you are tired.",
+    "backgroundColorHex": "#0D0C0A",
+    "textColorHex": "#F7F0E3"
+  },
+  {
+    "id": "page-010",
+    "type": "letter",
+    "title": "To Whatever Comes Next",
+    "date": "December 31, 2024",
+    "letterBody": "**To whoever holds this book,**\n\nThese pages are not a record of perfection. They are a record of *presence*.\n\nWe were here. We noticed things. We wrote them down.\n\nWe argued about which direction to walk in Lisbon and got lost anyway. We cried at films neither of us will admit to crying at. We made ordinary Tuesday evenings feel like something worth remembering.\n\nIf you are reading this years from now, know that we meant every word of it.\n\n*We were here, and it was good.*",
+    "letterSignature": "With all the love we had to give",
+    "backgroundColorHex": "#F5E6C8",
+    "textColorHex": "#2C1810",
+    "audioTrackId": "track-002"
+  }
+]
